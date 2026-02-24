@@ -79,13 +79,13 @@ export default function Footer() {
               >
                 <FaLinkedin size={20} />
               </a>
-              <a
+              {/* <a
                 href={`mailto:${personalInfo.email}`}
                 aria-label="Send email"
                 className="text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white"
               >
                 <FaEnvelope size={20} />
-              </a>
+              </a> */}
             </div>
           </div>
         </div>
